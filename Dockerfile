@@ -44,7 +44,7 @@ COPY --from=web-build /src/web/dist /srv
 
 # WAL-G, downloaded for the target architecture and checked against its published
 # SHA-256 (ADR 0016).
-FROM docker.io/library/alpine:3.24 AS walg
+FROM docker.io/library/alpine:3.25 AS walg
 ARG TARGETARCH
 ARG WALG_VERSION=v3.0.9
 RUN case "$TARGETARCH" in \
